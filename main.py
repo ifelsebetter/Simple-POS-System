@@ -335,7 +335,7 @@ class QrCode(BasePayment):
     def __init__(self, parent, app, total):
         super().__init__(parent, app, total)
         self.title("QR Payment")
-        self.geometry("300x400")
+        self.geometry("300x450")
 
         frame = Frame(self, padx=20, pady=20)
         frame.pack(fill=BOTH, expand=True)
